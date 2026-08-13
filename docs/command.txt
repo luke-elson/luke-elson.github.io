@@ -1,0 +1,1 @@
+pandoc index.md -s -c styles.css -B menu.html --toc --toc-depth=1 -o index.html

@@ -2,33 +2,33 @@
 title: Luke Elson
 ---
 
-I'm a philosopher at the [University of
-Reading](https://www.reading.ac.uk/philosophy/). My research and
-teaching are mostly in rational choice, metaethics, and normative
-ethics, especially as they apply to the environment.
+I'm a philosopher and head of department at the [University of
+Reading](https://www.reading.ac.uk/philosophy/).
 
-I'm from [Llanelli](https://en.wikipedia.org/wiki/Llanelli), a coastal
-town in South Wales.
-
-I've published [a piece about the necessity of 'negligible' emissions
+My research and teaching are mostly in rational choice, metaethics,
+and normative ethics. I'm espcially interested in environmental
+issues, and I've published [a piece about the necessity of
+'negligible' emissions
 reductions](https://theconversation.com/why-long-term-climate-choices-are-hard-to-make-a-philosopher-explains-277040)
 to mitigate climate change at [The
 Conversation](https://theconversation.com).
 
+I'm Deputy Treasurer of the [Mind
+Association](https://mindassociation.org/) and 'cybersmith' (website
+manager) of the [British Society for Ethical
+Theory](https://www.bset.org.uk/).
 
+I'm from [Llanelli](https://en.wikipedia.org/wiki/Llanelli), a coastal
+town in South Wales.
 
 
 # Research
 
-In metaethics, I'm interested in Global Normative Nihilism, moral
-error theory's more aggressive sibling. Not only categorical/external
-but also hypothetical/internal reasons claims are false. I argue that
-this view avoids (or embraces) 'companions in guilt' responses to
-queerness arguments for the moral error theory, and that it offers
-radical conceptual as well as metaphysical simplicity. It *is* a
-depressing (nihilistic!) view, but I argue that it won't lead to a
-complete loss of motivation or subjective concern, as some have
-argued.
+In metaethics, I'm interested in Global Normative Nihilism, which
+embraces 'companions in guilt' moral error theory: all reasons are
+indeed guilty. Despite nihilistic tendencies, I am also interested in
+questions in normative or practical ethics, especially about
+environmental sustainability.
 
 Most of my published research focuses on a cluster of issues around
 incomplete preferences, unsharp or imprecise credences, and value
@@ -37,10 +37,6 @@ incommensurability. In one sense of the word, two items are
 equally good. I've written a short introduction to incommensurability
 on its [PhilPapers
 page](https://philpapers.org/browse/incommensurability-of-value).
-
-Despite nihilistic tendencies, I am also interested in questions in
-normative or practical ethics, especially about environmental
-sustainability.
 
 
 ## Monograph
@@ -123,16 +119,16 @@ Volume 78, Issue 3, pp. 583-586. doi:10.1093/analys/any045.
 
 
 
-
-
-
-
-
 # Teaching
 
-In 2025-6 Semester 1 I taught 'Happy and Meaningful Lives' and
-'Current Moral Philosophy'. I have in the past also taught epistemology,
-metaphysics, logic, and mediaeval philosophy.
+In 2026-7 I will be teaching three modules:
+
+* Ethical Argument
+* Happy and Meaningful Lives
+* Introduction to Feminist Philosophy
+
+I have in the past also taught many other modules in ethics,
+epistemology, metaphysics, logic, and mediaeval philosophy.
 
 Here are some documents for current students:
 
@@ -144,14 +140,3 @@ Modules (mini-dissertations) in most areas of phiosophy---please read
 [this guide for my undergraduate dissertation
 students](./dissertation-guide.html) if you've been assigned to
 me.
-
-
-# Administrative Roles
-
-* Deputy Treasurer of the [Mind
-Association](https://mindassociation.org/)
-* 'Cybersmith' (website manager) of the [British Society for Ethical
-Theory](https://www.bset.org.uk/)
-* Local Organiser for the [2026
-Joint Session of the Mind Association and the Aristotelian
-Society](https://sites.google.com/view/2026-joint-session/).

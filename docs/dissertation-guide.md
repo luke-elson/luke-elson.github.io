@@ -1,21 +1,28 @@
 ---
-title: "Guide for BA dissertation students"
+title: "Guide for extended writing supervisees"
 author: Luke Elson
 ---
 
-I'm glad to be supervising your dissertation! I enjoy supervision, and
-I've learnt a lot of philosophy from it.
+This guide is for those writing a BA dissertation, an Independent
+Learning Module essay, or a Master's essay or dissertation with me. I
+enjoy supervision, and I've learnt a lot of philosophy from it.
 
-The dissertation done right can finish off your degree on a high,
-having written and thought about a topic of your choice that
-fascinates you. Done wrong, you are up at 2am a week before the
-deadline, emailing me a first draft and hoping that I can get comments
-to you in time for you to make changes. I hope the tips in this
-document help you avoid the second scenario.
+This document sets out some expectations and advice. Nothing here is
+set in stone... it's just how I normally do things, and some advice
+that I've picked up over the years.  Some of the advice will be more
+or less relevant depending on the level of study.
 
-This document sets out some expectations and advice. Nothing here is set
-in stone... it's just how I normally do things, and some advice that
-I've picked up over the years.
+If I had to summarise the advice here in some slogans, here they are:
+
+* You are almost certainly *adding* to a debate in the
+  literature. That means that you need to read and understand (and
+  explain to your marker) what has recently been said in it.
+* Don't get too attached to your first draft. Most of the quality
+  improvements happen between the first and second complete drafts. 
+* Submit a draft for comments far enough in advance of the deadline
+  that I can give meaningful advice and you can make changes.
+
+
 
 The dissertation is far more independent than other philosophy
 modules.  I won't chase you up about deadlines or meetings, and it's
@@ -27,12 +34,7 @@ But you should take the dissertation seriously. It is worth 40 credits
 and because the third year is worth twice as much as the second year,
 it is worth **four times** as much as a 20-credit second-year module.
 
-If this doesn't appeal to you, why not switch to an Independent
-Learning Module? The ILM is a perfectly respectable option, and many
-of our best students (including several who've gone on to further
-study in philosophy) have done it. I'd urge you to consider a change
-early in your final year, whilst you can still easily pick up an extra
-module to cover the credits. But if not, read on...
+
 
 ## The Process
 
