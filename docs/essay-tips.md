@@ -40,6 +40,9 @@ that is certainly important, especially in history of
 philosophy). More importantly: what are their reasons for thinking it,
 and are those reasons decisive? What's the truth of the matter?
 
+Of course, that was just a general guide and not a guarantee of how to
+get a certain mark. Questions and markers vary. Please don't sue me.
+
 # Choosing Your Question and the Introduction
 
 Usually, the essay question is asking for *your* point of view or
@@ -179,3 +182,8 @@ they are wrong? But in practice an ambitious attempt is usually at
 least interesting, and so will tend to be rewarded unless there are
 really serious misunderstandings. You should definitely not skip the
 explanations of core points necessary to your claims, though.
+
+I'll finish with a conclusion... like with this guide, you don't
+really need more than a sentence or two. In this guide, I've explained
+what we are looking for in a philosophy essay and some common
+techniques for improving your essay.
